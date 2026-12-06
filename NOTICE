@@ -1,0 +1,9 @@
+# Third-party material
+
+`data/cranfield/` contains the **Cranfield test collection** created by
+Cyril W. Cleverdon at the Cranfield Institute of Technology in the 1960s,
+exported from [ir_datasets](https://ir-datasets.com/cranfield).
+
+It is third-party material and is **not** covered by the MIT license in
+[`LICENSE`](LICENSE). See [`data/cranfield/README.md`](data/cranfield/README.md)
+for the original source and attribution.
